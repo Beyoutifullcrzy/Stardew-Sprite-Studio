@@ -4,3 +4,5 @@ Open index.html or publish these files at the root of a GitHub repository, then 
 Version 0.2: linked edits across all four static directions. Choose same pixel position, mirrored left/right, or exact matching color replacement (single click, ignores transparent source). Fill in position modes fills connected regions separately. Edits affect composite pixels, not source layers. Undo reverses linked strokes together. Animation scopes remain pending.
 
 Version 0.2.1: manually assign renamed imports to asset roles.
+
+Version 0.3: local IndexedDB asset persistence, clear-library control, thumbnail atlas browsing, adjusted hat offset preset, mobile controls. Galleries use provisional atlas block assumptions, particularly pants; they are not a verified complete game item index. Manual calibration remains available. Static four-frame composite editing and exports are retained. Walking animations, independent pixel edits per layer and skin palette mapping are not implemented. Browser storage may be cleared by the browser. No game assets included.
