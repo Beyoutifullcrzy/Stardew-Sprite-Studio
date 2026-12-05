@@ -6,3 +6,5 @@ Version 0.2: linked edits across all four static directions. Choose same pixel p
 Version 0.2.1: manually assign renamed imports to asset roles.
 
 Version 0.3: local IndexedDB asset persistence, clear-library control, thumbnail atlas browsing, adjusted hat offset preset, mobile controls. Galleries use provisional atlas block assumptions, particularly pants; they are not a verified complete game item index. Manual calibration remains available. Static four-frame composite editing and exports are retained. Walking animations, independent pixel edits per layer and skin palette mapping are not implemented. Browser storage may be cleared by the browser. No game assets included.
+
+Version 0.3.1: combined hair gallery, numbered choices, no-hair option, per-direction offsets, provisional shirt offset raised two pixels. Existing IndexedDB retained. Full directional atlas calibration remains pending.
